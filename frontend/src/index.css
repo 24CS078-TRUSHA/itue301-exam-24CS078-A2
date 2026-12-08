@@ -632,6 +632,55 @@ select:focus {
   font-size: 2rem;
 }
 
+.doctor-panel-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.doctor-panel-heading h2 {
+  margin-bottom: 6px;
+}
+
+.doctor-kicker {
+  margin: 0 0 7px;
+  color: var(--color-primary);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.doctor-description {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.94rem;
+}
+
+.doctor-count {
+  flex: 0 0 auto;
+  border-radius: 999px;
+  background: #e6f4f2;
+  color: var(--color-primary-dark);
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+
+.doctor-status-button {
+  width: 100%;
+  margin-top: 18px;
+}
+
+.doctor-final-note {
+  margin: 18px 0 0;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
 .spinner-wrap {
   display: flex;
   align-items: center;
@@ -747,6 +796,12 @@ select:focus {
 
   .booking-grid {
     grid-template-columns: 1fr;
+  }
+
+  .doctor-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
   }
 
   .slot-grid {

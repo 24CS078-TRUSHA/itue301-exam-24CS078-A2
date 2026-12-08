@@ -61,6 +61,14 @@ exports.getMyAppointments = async (req, res) => {
   res.json({ success: true, count: appointments.length, appointments });
 };
 
+// GET /api/v1/appointments/doctor (doctor) - clinic appointment queue
+exports.getDoctorAppointments = async (req, res) => {
+  const appointments = await Appointment.find()
+    .sort({ date: 1, timeSlot: 1 })
+    .populate(...POPULATE);
+  res.json({ success: true, count: appointments.length, appointments });
+};
+
 // PATCH /api/v1/appointments/:id/cancel  (owner only)
 exports.cancelAppointment = async (req, res) => {
   const { id } = req.params;

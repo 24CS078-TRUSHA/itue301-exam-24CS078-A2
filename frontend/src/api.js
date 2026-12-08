@@ -35,4 +35,6 @@ export const registerUser = (form) => request('/auth/register', { method: 'POST'
 export const getDoctors = () => request('/doctors');
 export const bookAppointment = (token, payload) => request('/appointments', { method: 'POST', body: payload, token });
 export const getMyAppointments = (token) => request('/appointments/my', { token });
+export const getDoctorAppointments = (token) => request('/appointments/doctor', { token });
+export const updateAppointmentStatus = (token, id, status) => request(`/appointments/${id}/status`, { method: 'PATCH', body: { status }, token });
 export const cancelAppointment = (token, id) => request(`/appointments/${id}/cancel`, { method: 'PATCH', token });
